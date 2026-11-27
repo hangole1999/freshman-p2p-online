@@ -1,0 +1,32 @@
+.game-info-tag{font-size:11px;line-height:1.5;color:var(--muted,#b9c8dd);margin:0}
+.game-info-links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;min-width:0}
+.game-info-links a{min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px;overflow-wrap:anywhere}
+footer.game-info-footer{flex-wrap:wrap;gap:0 20px;align-items:flex-start;padding-inline:8px}
+.game-info-footer .game-info-tag{flex-basis:100%;padding:0 0 4px}
+.info-sections{font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+.info-sections section{padding-block:20px;border-top:1px solid var(--line,#354967);scroll-margin-top:16px}
+.info-sections h2,.info-sections h3{margin:0 0 12px;font-size:16px;line-height:1.5;letter-spacing:0}
+.info-sections p{margin:0 0 12px;color:var(--muted,#b9c8dd)}
+.info-sections .original-game-title{font-size:16px;color:var(--text,#edf3fc);font-weight:700;line-break:strict;overflow-wrap:anywhere}
+.info-sections a{color:inherit;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+#about-menu{width:min(640px,calc(100% - 24px));max-height:calc(var(--visible-height,100dvh) - 24px);padding:24px;overscroll-behavior:contain}
+#about-menu .dialog-heading{position:sticky;top:-24px;margin:-24px -24px 16px;padding:16px 20px;background:var(--panel,#10203a);z-index:1;align-items:center;gap:12px}
+#about-menu [tabindex="-1"]:focus{outline:0}
+#about-menu .info-sections section:first-child{border-top:0;padding-top:0}
+.info-menu-link{display:flex;min-height:48px;margin-top:12px;border-top:1px solid var(--line,#354967);padding-top:12px;color:inherit;text-underline-offset:4px}
+.info-page{max-width:720px;margin:20px auto;padding:24px;background:var(--panel,#10203a);border:1px solid var(--line,#354967)}
+.info-page h1{font-size:24px;line-height:1.4;margin:12px 0 20px;overflow-wrap:anywhere}
+.info-page-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.info-page-header a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.info-page-language{max-width:100%;min-width:0}
+.info-page-language .hselect{max-width:100%}
+.info-page nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:16px}
+.info-page nav a{min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere;text-underline-offset:4px}
+@media(max-width:600px){
+ .info-page{margin:4px auto;padding:20px 16px}
+ .info-page h1{font-size:22px}
+ #about-menu{padding:20px 16px;max-width:calc(100vw - 16px);max-height:calc(var(--visible-height,100dvh) - 16px)}
+ #about-menu .dialog-heading{top:-20px;margin:-20px -16px 16px;padding:12px 16px}
+ .game-info-links{gap:0 16px}
+}
+@media(max-height:420px) and (orientation:landscape){#about-menu{max-height:calc(var(--visible-height,100dvh) - 12px)}.info-sections section{padding-block:14px}}

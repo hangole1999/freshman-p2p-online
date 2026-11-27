@@ -1,0 +1,16 @@
+Freshman / 후레쉬맨
+Original game title: 無個性戦隊○○レンジャー
+
+Original authorship has not been independently confirmed. Archive and fan-site
+credits are not treated as confirmed authorship. Original graphics, audio, text,
+timelines and behavior data belong to their respective rights holders. Existing
+embedded credits are preserved.
+
+Web implementation, online/local co-op, P2P and relay transport, room chat,
+mobile controls and language support: hangole.
+
+Unofficial project; no affiliation or endorsement is claimed. Applicable reuse
+permissions have not been independently confirmed. Publication grants no blanket
+license over original material, translations, derived images or web additions.
+The package is UNLICENSED. Dependency licenses apply only to those dependencies;
+see third-party-notices.txt.

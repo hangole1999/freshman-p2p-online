@@ -1,0 +1,20 @@
+/* Product tokens; canonical engine and keyboard behavior remain vendored unchanged. */
+:root {
+  --hselect-bg: #081833;
+  --hselect-panel: #102a51;
+  --hselect-fg: #f2f6ff;
+  --hselect-muted: #a7bad6;
+  --hselect-border: #628ac4;
+  --hselect-accent: #ffda66;
+  --hselect-hover: #254875;
+  --hselect-radius: 5px;
+  --hselect-font: inherit;
+  --hselect-height: 48px;
+}
+
+.utilities .hselect { width:170px; max-width:170px; }
+.utilities .hselect-trigger { min-height:44px; padding:8px 10px; font-size:16px; background:var(--hselect-bg); border-color:var(--hselect-border); color:var(--hselect-fg); }
+@media(max-width:700px) { .utilities .hselect { width:100%; max-width:none; } .utilities .hselect-trigger { padding:4px 6px; } }
+
+/* A closing top-layer panel must not intercept the next action during its fade. */
+.hselect-panel:not([data-open]) { pointer-events:none; }

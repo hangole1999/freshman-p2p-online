@@ -1,0 +1,22 @@
+{
+  "name": "freshman-p2p-online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22.22.0" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run typecheck && vite build",
+    "preview": "node scripts/dev.mjs --preview",
+    "typecheck": "tsc --noEmit && tsc -p worker/tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test --test-concurrency=2 test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261104.1",
+    "typescript": "6.0.3",
+    "vite": "7.3.8",
+    "wrangler": "4.157.0",
+    "ws": "8.21.0"
+  }
+}
